@@ -81,8 +81,6 @@ const config = {
           showReadingTime: false,
           blogSidebarTitle: 'Blog',
           blogSidebarCount: 'ALL',
-
-
         },
 
 
