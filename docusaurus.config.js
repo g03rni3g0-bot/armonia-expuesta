@@ -123,11 +123,7 @@ const config = {
             position: 'right', // Position on the left or right of the navbar
           },
 
-          {
-            label: 'PDF', // The name to be shown
-            href: 'https://ernestory8.gumroad.com/l/jtywjl', // The full external URL
-            position: 'right', // Position on the navbar
-          },
+
 
           {
             to: '/APP', // Link to your custom page URL path
@@ -135,11 +131,7 @@ const config = {
             position: 'right', // Position on the left or right of the navbar
           },
 
-          {
-            label: 'Telegram', // The name to be shown
-            href: 'https://t.me/+z8CqgSWodZllN2I5', // The full external URL
-            position: 'right', // Position on the navbar
-          },
+
 
 
         ],
