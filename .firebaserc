@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "armonia-expuesta-98"
+  },
+  "targets": {
+    "armonia-expuesta-98": {
+      "hosting": {
+        "main": [
+          "armonia-expuesta"
+        ]
+      }
+    }
+  }
+}

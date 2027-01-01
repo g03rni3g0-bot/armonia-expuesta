@@ -10,7 +10,7 @@ const config = {
   favicon: '/img/guitar&amp.jpg',
 
   // Set the production url of your site here
-  url: 'https://armonia-expuesta.netlify.app',
+  url: 'https://armonia-expuesta.web.app',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -117,11 +117,11 @@ const config = {
 
         items: [
 
-          {
-            to: '/donaciones', // Link to your custom page URL path
-            label: 'Donaciones', // The text displayed in the navbar
-            position: 'right', // Position on the left or right of the navbar
-          },
+    {
+      type: 'html',
+      position: 'right',
+      value: `<a href='https://cafecito.app/armonia-expuesta' rel='noopener' target='_blank'><img srcset='https://cdn.cafecito.app/imgs/buttons/button_5.png 1x, https://cdn.cafecito.app/imgs/buttons/button_5_2x.png 2x, https://cdn.cafecito.app/imgs/buttons/button_5_3.75x.png 3.75x' src='https://cdn.cafecito.app/imgs/buttons/button_5.png' alt='Invitame un café en cafecito.app' /></a>`,
+    },
 
 
 

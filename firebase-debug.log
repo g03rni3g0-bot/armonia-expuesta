@@ -1,0 +1,52 @@
+[debug] [2026-12-16T21:57:50.428Z] ----------------------------------------------------------------------
+[debug] [2026-12-16T21:57:50.430Z] Command:       /home/ernest/.config/nvm/versions/node/v22.23.3/bin/node /home/ernest/.config/nvm/versions/node/v22.23.3/bin/firebase hosting:sites:create armonia-expuesta --project armonia-expuesta-98
+[debug] [2026-12-16T21:57:50.431Z] CLI Version:   15.40.0
+[debug] [2026-12-16T21:57:50.431Z] Platform:      linux
+[debug] [2026-12-16T21:57:50.431Z] Node Version:  v22.23.3
+[debug] [2026-12-16T21:57:50.432Z] Detected Agent: unknown
+[debug] [2026-12-16T21:57:50.432Z] Time:          Wed Dec 16 2026 18:57:50 GMT-0300 (hora estándar de Argentina)
+[debug] [2026-12-16T21:57:50.432Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-16T21:57:50.904Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-16T21:57:50.905Z] > authorizing via signed-in user (ernesto.roberts.707@gmail.com)
+[debug] [2026-12-16T21:57:50.905Z] [iam] checking project armonia-expuesta-98 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-16T21:57:50.925Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:50.925Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:50.927Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions [none]
+[debug] [2026-12-16T21:57:50.927Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions  x-goog-user-project=armonia-expuesta-98
+[debug] [2026-12-16T21:57:50.927Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-16T21:57:51.964Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions 403
+[debug] [2026-12-16T21:57:51.967Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions {"error":{"code":403,"message":"Project armonia-expuesta-98 has been deleted.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"USER_PROJECT_DENIED","domain":"googleapis.com","metadata":{"containerInfo":"armonia-expuesta-98","service":"cloudresourcemanager.googleapis.com","consumer":"projects/armonia-expuesta-98"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Project armonia-expuesta-98 has been deleted."}]}}
+[debug] [2026-12-16T21:57:51.969Z] [iam] error while checking permissions, command may fail: Request to https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98:testIamPermissions had HTTP Error: 403, Project armonia-expuesta-98 has been deleted.
+[debug] [2026-12-16T21:57:51.975Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:51.975Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:51.975Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/armonia-expuesta-98/services/cloudresourcemanager.googleapis.com [none]
+[debug] [2026-12-16T21:57:51.975Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/armonia-expuesta-98/services/cloudresourcemanager.googleapis.com  x-goog-user-project=armonia-expuesta-98
+[debug] [2026-12-16T21:57:52.881Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/armonia-expuesta-98/services/cloudresourcemanager.googleapis.com 403
+[debug] [2026-12-16T21:57:52.883Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/armonia-expuesta-98/services/cloudresourcemanager.googleapis.com [omitted]
+[debug] [2026-12-16T21:57:52.884Z] Unable to check that https://cloudresourcemanager.googleapis.com is enabled on armonia-expuesta-98. Calls to it will fail if it is not enabled
+[debug] [2026-12-16T21:57:52.884Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:52.885Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:52.885Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98 [none]
+[debug] [2026-12-16T21:57:53.099Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98 200
+[debug] [2026-12-16T21:57:53.099Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/armonia-expuesta-98 {"projectNumber":"117323718781","projectId":"armonia-expuesta-98","lifecycleState":"DELETE_REQUESTED","name":"armonia-expuesta","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-12-15T17:57:10.887Z"}
+[debug] [2026-12-16T21:57:53.101Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:53.101Z] Checked if tokens are valid: true, expires at: 1797460875023
+[debug] [2026-12-16T21:57:53.102Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/117323718781/sites siteId=armonia-expuesta&validateOnly=true
+[debug] [2026-12-16T21:57:53.102Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/117323718781/sites {"appId":""}
+[debug] [2026-12-16T21:57:54.966Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/117323718781/sites 400
+[debug] [2026-12-16T21:57:54.967Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/117323718781/sites {"error":{"code":400,"message":"Invalid name: `armonia-expuesta` is reserved by another project; try something like `armonia-expuesta-1c217` instead","status":"FAILED_PRECONDITION"}}
+[warn] ⚠  Invalid name: `armonia-expuesta` is reserved by another project; try something like `armonia-expuesta-1c217` instead 
+[debug] [2026-12-17T09:29:37.790Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (/home/ernest/.config/nvm/versions/node/v22.23.3/lib/node_modules/firebase-tools/node_modules/@inquirer/core/dist/commonjs/lib/create-prompt.js:101:37)
+    at Interface.emit (node:events:519:28)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1144:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:531:35)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12)
+[error] 
+[error] Error: An unexpected error has occurred.

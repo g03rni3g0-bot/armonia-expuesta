@@ -3173,9 +3173,10 @@ En el próximo ejemplo veremos otro ejemplo de eso pero con una variación extra
 &nbsp;<a class="magentaDom">G#7</a>: <a class="lnk"  href="/armonia/arm2#dom-rel-men" >Vdevi</a>
 &nbsp;<a class="rojo">C</a>: <a class="lnk"  href="#bvisolo">bVI prestado del modo paralelo menor</a>
 &nbsp;<a class="rojo">D</a>: <a class="lnk"  href="#prestados">bVII prestado del modo paralelo menor</a> 
-
 </code>
 
+<p class="md_footnote_size">*Nota: Lithium en realidad esta en clave de D con lo cual la progresión real es D-<a class="magentaDom">F#7</a>-Bm-G-<a class="rojo">Bb</a>-<span class="rojo">C</span>-A-<a class="rojo">C</a>-D pero es tocada como los acordes como en clave de E pero con la guitarra afinada 2 semitonos por debajo de la afinación standard.<br />Se mantuvo esa notación a fin de facilitar la comparación con varios ejemplos que siguen aquí abajo:  
+</p>
 
 Acá vemos como la progresión <a class="lnk"  href="#bVI-bVII-I">bVI-bVII-I</a> (C-D-E en clave de E) es abortada pasando de D a B (V en clave de E) en vez de a E, desde donde luego vuelve a D para si resolver en E. 
 
@@ -3187,7 +3188,7 @@ La confluencia de de las variantes <a class="lnk"  href="#crybabycry">bVII-I</a>
 <a class="anchor" id="mustard"></a>
 
 
-&nbsp;<a class="lnk"  href="#lithium" >Lithium</a> recuerda mucho a Mean Mr Mustard por estar en la misma clave, por la proximidad con el dominanter (B7) y por la forma en qué se invierte la dirección de la progresión <a class="lnk"  href="#bVI-bVII-I">bVI-bVII-I</a> antes de llegar a la tónica, pero <a class="lnk"  href="#lithium" >Lithium</a> si recurre a la resolución <a class="lnk"  href="#crybabycry">bVII-I</a> en un movimiento qué recuerda al qué hacen estos mismos acordes en <a class="lnk"  href="#aday">A Day In The Life</a> y también en clave de E antes de <a target="_blank" href="https://es.wikipedia.org/wiki/Modulaci%C3%B3n_(m%C3%Basíca)" >modular</a> a G, con la diferencia de qué acá simplemente se vuelve a E.
+&nbsp;<a class="lnk"  href="#lithium" >Lithium</a> recuerda mucho a Mean Mr Mustard  por la proximidad con el dominanter (B7) y por la forma en qué se invierte la dirección de la progresión <a class="lnk"  href="#bVI-bVII-I">bVI-bVII-I</a> antes de llegar a la tónica, pero <a class="lnk"  href="#lithium" >Lithium</a> si recurre a la resolución <a class="lnk"  href="#crybabycry">bVII-I</a> en un movimiento qué recuerda al qué hacen estos mismos acordes en <a class="lnk"  href="#aday">A Day In The Life</a> y también en clave de E antes de <a target="_blank" href="https://es.wikipedia.org/wiki/Modulaci%C3%B3n_(m%C3%Basíca)" >modular</a> a G, con la diferencia de qué acá simplemente se vuelve a E.
 
 
 
@@ -6128,6 +6129,9 @@ Para corroborarlo vamos a poner por ejemplo una canción qué en la transcripci�
 &nbsp;<a class="rojo">C</a>: <a class="lnk"  href="#bvisolo">bVI prestado del modo paralelo menor</a>
 &nbsp;<a class="rojo">D</a>: <a class="lnk"  href="#prestados">bVII prestado del modo paralelo menor</a> 
 </code>
+<p class="md_footnote_size">*Nota: Lithium en realidad esta en clave de D con lo cual la progresión real es D-<a class="magentaDom">F#7</a>-Bm-G-<a class="rojo">Bb</a>-<span class="rojo">C</span>-A-<a class="rojo">C</a>-D pero es tocada como los acordes como en clave de E pero con la guitarra afinada 2 semitonos por debajo de la afinación standard. 
+</p>
+
 
 
 
@@ -6135,6 +6139,6 @@ Ahora bien, el origen de cada acorde estadebidamente explicado en el gráfico, a
 
 
 
-Otro caso en qué la canción es tocada con acordes "5" es <a target="_blank" href="http://www.losacordes.com/Acordes/ramones/the-kkk-took-my-baby-away"  >The KKK took my baby away</a> <a target="_blank" href="https://www.youtube.com/watch?v=hT1OKo1rT84"  ><FAIcon icon="fa-solid fa-play"  /></a> yo la trascribi como I-<a class="lnk"  href="/armonia/arm2#vdeii">Vdeii</a>-ii ósea G#-F-Bbm toquemosla en cambio como G#-Fm-Bbm (lo cuál es más natural desde el punto de vista <a class="lnk"  href="/armonia/arm1#laclave">diatónico</a> dado qué Fm es el <a class="lnk"  href="/armonia/arm1#aco-rel">relativo menor</a> de G#) y digame cuál de las dos suen más parecida a la versión qué todos conocemos? La idea es qué a la hora de analizar los acordes de una canción todos los sonidos presentes sean analizados....
+Otro caso en qué la canción es tocada con acordes "5" es <a target="_blank" href="http://www.losacordes.com/Acordes/ramones/the-kkk-took-my-baby-away"  >The KKK took my baby away</a> <a target="_blank" href="https://www.youtube.com/watch?v=hT1OKo1rT84"  ><FAIcon icon="fa-solid fa-play"  /></a> yo la trascribi como I-<a class="lnk"  href="/armonia/arm2#vdeii">Vdeii</a>-ii ósea G#-F-Bbm toquemosla en cambio como G#-Fm-Bbm (lo cuál es más natural desde el punto de vista <a class="lnk"  href="/armonia/arm1#laclave">diatónico</a> dado qué Fm es el <a class="lnk"  href="/armonia/arm1#aco-rel">relativo menor</a> de G#) y digame cuál de las dos suen más parecida a la versión qué todos conocemos? La idea es qué a la hora de analizar los acordes de una canción todos los sonidos presentes sean analizados...
 
 
